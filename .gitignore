@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment variables (secrets) — see .env.example in each folder
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+dist-ssr/
+
+# Logs
+*.log
+
+# Local API test requests (contain real credentials)
+Backend/request.rest
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
